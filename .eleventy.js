@@ -2,6 +2,9 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("site/**");
   eleventyConfig.ignores.add("posts/_TEMPLATE.md");
+  eleventyConfig.ignores.add("Steam/**");
+  eleventyConfig.ignores.add("Docs/**");
+  eleventyConfig.ignores.add("content/**");
 
   eleventyConfig.addPassthroughCopy({ "site/css": "css" });
   eleventyConfig.addPassthroughCopy({ "site/js": "js" });
