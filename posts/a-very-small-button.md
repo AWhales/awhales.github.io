@@ -16,7 +16,9 @@ By the evening I had two nice little animations playing one after the other, whi
 
 ![The A button growing into a text box](/assets/notes/button.webm)
 
-The whole thing takes 11 frames, which is under a fifth of a second.
+The whole thing takes 11 frames, which is under a fifth of a second. Here it is close up, at a quarter of the speed.
+
+![The A button up close, swelling into the text box in slow motion](/assets/notes/button-close.webm)
 
 Then I spent some of the next day deciding how long the button should stay hidden after you've finished reading. It was two thirds of a second. Now it's one second.
 
