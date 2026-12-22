@@ -2,7 +2,6 @@
 title: A very small button
 date: 2026-12-22
 preview: /assets/notes/button.webm
-wip: true
 layout: layouts/post.njk
 ---
 
