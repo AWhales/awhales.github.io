@@ -10,7 +10,7 @@ I spent a day on a button!
 
 The idea has been on a long list of to-dos for a while, and was finally spurred on by working on a scene where the player suddenly finds themselves in *darkness* - it’s quite hard to tell what is and isn’t interactive in the dark!
 
-So now, when you stop in front of something that DOES anything, a small indicator button pops up in the corner of the screen. Except clearly that wasn’t enough, it also had to look ‘pressed’ when it was pressed. Then it needed to shrink away nicely if you turned away from the ‘something’. Once all that was in, the text box just APPEARING suddenly felt wrong... so I dug up the long disabled animation code and began tinkering.
+So now, when you stop in front of something that DOES anything, a small indicator button pops up in the corner of the screen. Except clearly that wasn’t enough, it also had to look ‘pressed’ when it was pressed. Then it needed to shrink away nicely if you turned away from the ‘something’. Once all that was in, the text box just APPEARING suddenly felt wrong... so I dug up the long abandoned animation code and began tinkering.
 
 ![The A button growing into a text box](/assets/notes/button.webm)
 
