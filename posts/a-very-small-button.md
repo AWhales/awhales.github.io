@@ -6,13 +6,8 @@ wip: true
 layout: layouts/post.njk
 ---
 
-I recently spent a day on a button that is ten pixels wide.
-
-The game didn't have a good way of telling you when you could interact with something. So now, when you stop in front of something that has something to say, a little A button pops up in the bottom corner of the screen. Simple enough.
-
-Then it needed to look pressed when you press it. Then it needed to shrink away before the text box turned up. Then the text box just appearing looked a bit rude next to it, so that had to slide in from the bottom.
-
-By the evening I had two nice little animations playing one after the other, which is one more than you want to sit through every time you look at a bin. So I made them the same animation. The button *is* the text box now. You press A and it shoots out across the screen, then swells upwards into the full panel. They're both the same blue, and it starts out exactly the shape of the button, so your eye joins the dots.
+It’s been a busy week! A large chunk of work has gone into polishing the vertical slice and it’s coming together nicely, but typically along the way I detoured into things that probably aren’t that important - like this lovely little 10 pixel button.  The idea has been on a long list of to do’s for a while, and was finally spurred on by working on a scene where the player suddenly finds themselves in *darkness* - its quite hard to tell what is and isn’t interactive in the dark!
+ So now, when you stop in front of something that DOES anything, a small indicator button pops up in the corner of the screen. Except clearly that wasn’t enough, it also had to look ‘pressed’ when it was pressed. Then it needed to shrink away nicely if you turned away from the ‘something’, and once all of that was in suddenly the text box just APPEARING instantly felt wrong... so I dug up the long disabled animation code for the text box and began tinkering.   Anyway you get the picture. By the end of the evening I had both animations playing nicely with each other, when the button is pressed it grows across the screen a swells upward into the full panel in one motion. I think it’s pretty nice, and probably totally unnecessary. I blame all the UI/UX videos in my YouTube feed.  
 
 ![The A button growing into a text box](/assets/notes/button.webm)
 
@@ -23,7 +18,5 @@ The whole thing takes 11 frames, which is under a fifth of a second. Here it is 
 And again at a quarter of the speed.
 
 ![The A button up close at a quarter of the speed](/assets/notes/button-close-slow.webm)
-
-Then I spent some of the next day deciding how long the button should stay hidden after you've finished reading. It was two thirds of a second. Now it's one second.
 
 I don't think anyone will ever mention it, but you'll be pressing that button an awful lot, so I'd like it to feel nice.
