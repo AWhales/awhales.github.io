@@ -10,11 +10,11 @@ I spent a day on a button!
 
 The idea has been on a long list of to-dos for a while, and was finally spurred on by working on a scene where the player suddenly finds themselves in *darkness* - it’s quite hard to tell what is and isn’t interactive in the dark!
 
-So now, when you stop in front of something that DOES anything, a small indicator button pops up in the corner of the screen. Except clearly that wasn’t enough, it also had to look ‘pressed’ when it was pressed. Then it needed to shrink away nicely if you turned away from the ‘something’. Once all that was in, the text box just APPEARING suddenly felt wrong... so I dug up the long abandoned animation code and began tinkering.
+So now, when you stop in front of something that DOES anything, a tiny 10 pixel button pops up in the corner of the screen. Except clearly that wasn’t enough, it also had to look ‘pressed’ when it was pressed. Then it needed to shrink away nicely if you turned away from the ‘something’. Once all that was in, the text box just APPEARING suddenly felt wrong... so I dug up the long abandoned animation code and began tinkering.
 
 ![The A button growing into a text box](/assets/notes/button.webm)
 
-Anyway you get the picture. By the end of the evening I had both animations playing nicely with each other, when the button is pressed it grows across the screen and swells upward into the full panel in one motion. I’m really pleased with it, and it’s probably totally unnecessary. I blame all the UI/UX videos in my YouTube feed.
+Anyway you get the picture. By the end of the evening I had both animations playing nicely with each other. When the button is pressed, it grows across the screen and swells upward into the full panel in one motion. I’m really pleased with it, and it’s probably totally unnecessary. I blame all the UI/UX videos in my YouTube feed.
 
 The whole thing takes 11 frames, which is under a fifth of a second. Here it is close up.
 
