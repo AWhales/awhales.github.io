@@ -20,6 +20,10 @@ The whole thing takes 11 frames, which is under a fifth of a second. Here it is 
 
 ![The A button up close, swelling into the text box](/assets/notes/button-close.webm)
 
+And again at a quarter of the speed.
+
+![The A button up close at a quarter of the speed](/assets/notes/button-close-slow.webm)
+
 Then I spent some of the next day deciding how long the button should stay hidden after you've finished reading. It was two thirds of a second. Now it's one second.
 
 I don't think anyone will ever mention it, but you'll be pressing that button an awful lot, so I'd like it to feel nice.
