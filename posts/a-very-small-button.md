@@ -1,8 +1,7 @@
 ---
 title: A very small button
 date: 2026-12-22
-# When you have the clip: add button.webm and button-still.png to site/assets/notes/, then uncomment this.
-# preview: /assets/notes/button.webm
+preview: /assets/notes/button.webm
 wip: true
 layout: layouts/post.njk
 ---
@@ -15,9 +14,7 @@ Then it needed to look pressed when you press it. Then it needed to shrink away 
 
 By the evening I had two nice little animations playing one after the other, which is one more than you want to sit through every time you look at a bin. So I made them the same animation. The button *is* the text box now. You press A and it shoots out across the screen, then swells upwards into the full panel. They're both the same blue, and it starts out exactly the shape of the button, so your eye joins the dots.
 
-<!-- Clip goes here. Walk up to something, wait for the button, press A, let the box open. About 5 seconds, no sound. Then uncomment:
 ![The A button growing into a text box](/assets/notes/button.webm)
--->
 
 The whole thing takes 11 frames, which is under a fifth of a second.
 
